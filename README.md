@@ -9,4 +9,4 @@ I'm on a focused journey into **AI Engineering** — sharpening my Python, learn
 
 **Currently learning:** DSA · Machine Learning · LangChain · HuggingFace
 
-📫 Reach me on [LinkedIn](Rovaniaina Michael RATSIMBAZAFY) | 🌐 [MyBalance](https://mybalancya.com)
+📫 Reach me on [LinkedIn](https://www.linkedin.com/in/rovaniainamichael/) | 🌐 [MyBalance](https://mybalancya.com)
